@@ -35,7 +35,7 @@ If you no longer need the cache, you can remove `_work` in two ways:
 
 ## Sample Files
 
-The [`Samples/`](../../Samples) folder contains:
+The `Samples/` folder contains:
 
 - an example motion photo
 - generated output files created by the application
