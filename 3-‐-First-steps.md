@@ -6,7 +6,7 @@ This page walks through a simple first test with the sample motion photo include
 
 Start `MotionPhotoWorkbench.exe`.
 
-If `ffmpeg.exe` is missing, the application will show a message explaining that you need to provide it first. See [Installation](Installation.md).
+If `ffmpeg.exe` is missing, the application will show a message explaining that you need to provide it first. See [Installation](https://github.com/ScientificTools/MotionPhotoWorkbench/wiki/2-%E2%80%90-Installation).
 
 ## 2. Load the Sample Motion Photo
 
