@@ -10,7 +10,7 @@ If `ffmpeg.exe` is missing, the application will show a message explaining that 
 
 ## 2. Load the Sample Motion Photo
 
-Open the `.jpg` sample file provided in [`Samples/`](../../Samples).
+Open the `.jpg` sample file provided in `Samples/`.
 
 Before loading starts, the application may display a warning about the estimated disk space required for the working directory. You must confirm the load before frame extraction begins.
 
@@ -69,7 +69,7 @@ Four export formats are available:
 - WebM
 - animated WebP
 
-These formats are suitable for web use. Example outputs are available in [`Samples/`](../../Samples).
+These formats are suitable for web use. Example outputs are available in `Samples/`.
 
 When you are done exporting, close the preview / crop window.
 
