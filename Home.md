@@ -34,3 +34,6 @@ Pour le rapport taille/qualité, le format WEBM est bluffant, presque écologiqu
 
 Attention, si le résultat fait **0,3 Mo**, l'espace de travail temporaire sur disque a nécessité **163Mo**, pour **45 images** : et oui, il faut stocker temporairement les images extraites, colorimétrées et alignées puis croppées avant de pouvoir reconstituer une video et les images sont extraites et traitées au format intermédiaire PNG pour ne pas ajouter de pertes à la compression. Cet espace est bien sûr libérable à la fin, et le travail effectué peut être sauvegardé sans les images dans un fichier projet.
 
+PUB (mais sans intérêt personnel), vous pouvez voir plus d'exemples de résultats sur mon site de balade ornithologique et nature en ville : https://www.baladechampvert.fr
+
+
