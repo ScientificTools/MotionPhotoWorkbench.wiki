@@ -25,7 +25,7 @@ plusieurs sources variées :
 - des vidéos d'un peu tous les formats standards - mais courtes s'il vous plait, avec 2s, vous aurez besoin d'à peu près 150Mo de disque pour le traitement, alors pour 1 min, ça fait... 4,5 Go ?
 - des images animées sortant de smartphones tels que google Pixel, Samsung, iPhone, avec leurs formats propriétaires...
 
-**attention**, en l'état, limité par mon budget smartphone, j'ai utilisé le google Pixel (9A qui a la bonne idée de ne posséder que 2 objectifs, ce qui est pratique en digiscopie). Ne disposant pas de Samsung ou iPhone (encore question de budget), je suis preneur de vos essais, et si vous m'envoyez des exemples de photos, je me ferai fort des les rendre compatibles - c'est un peu le but.
+**attention**, en l'état, limité par mon budget smartphone, j'ai utilisé le google Pixel (9A qui a la bonne idée de ne posséder que 2 objectifs, ce qui est pratique en digiscopie). Ne disposant pas de Samsung ou iPhone (encore question de budget), je suis preneur de vos retours, et si vous m'envoyez des exemples de photos, je me ferai fort des les rendre compatibles - c'est un peu le but.
 
 **Un exemple de ce que fait MotionPhotoWorkBench**
 
