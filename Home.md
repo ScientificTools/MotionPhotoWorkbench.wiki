@@ -8,7 +8,8 @@ Simple ! Depuis le smartphone (ou un appareil photo adapté), on prend une photo
 
 **A quoi ça sert ? Qu' est-ce que ça apporte ?**
 On peut se le demander... Lorsque cette image video sort du smartphone, c'est un fichier .JPG, qui contient par une astuce d'encodage une des photos fixes, suivi en fin de fichier d'un MPEG contenant la video. 
-Aucun logiciel (presque) ne sait lire ces photos animées autrement qu'en constatant que ça ressemble à un JPEG (photo fixe) et en ne le lisant que comme photo simple, et en écartant le MPEG d'animation. On est condamné à consulter l'animation depuis son téléphone ou appareil photo. A la limite, ça peut servir à choisir la meilleure photo de la rafale, mais pas d'exploitation de la video, simplement, sur une page WEB.
+Aucun logiciel (presque) ne sait lire ces photos animées autrement qu'en constatant que ça ressemble à un JPEG (photo fixe) et en n'exploitant que le JPEG comme photo simple, et en oubliant le MPEG d'animation. 
+Donc à quoi ça sert : pas grand chose... On est condamné à consulter l'animation depuis son smartphone ou appareil photo. A la limite, ça peut servir à choisir la meilleure photo de la rafale, mais pas d'exploitation de la video, simplement, sur une page WEB.
 
 Pourtant, ces animations courtes apportent de la vie et du relief à une photo. Elles n'ont pas non plus la lourdeur des videos de 10 min.
 En ornithologie, les oiseaux étant constamment en mouvement, 1s d'animation, c'est déjà un régal, une tranche de vie, comparé à une photo fixe, plastique, graphique, mais figée, comme empaillée.
