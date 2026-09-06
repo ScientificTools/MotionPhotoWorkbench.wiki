@@ -19,6 +19,14 @@ En parlant d'ornithologie, les photos sont prises avec une longue vue, et un sma
 
 Possesseur d'une longue vue stabilisée (par flemme de me déplacer avec un trépied), et d'un smartphone pour faire de la digiscopie, j'ai essayé les photos animées, et confronté à l'absence d'outil pour les retravailler, à l'heure de l'aide technique de l'IA dans le développement, je me suis lancé dans l'aventure de créer cet outil manquant. Je l'utilise pour moi, et le met à disposition sans contrainte de license, ni de code source pour tous ceux qui voudraient tenter l'aventure. MotionPhotoWorkBench est né avec des moyens limités : je n'ai pas de MAC, je tourne sous Windows, donc il n'est ciblé que Windows. Si ce projet arrive à intéresser une communauté, il grandira, mais pour l'instant, il a cette limite.
 
+**Quels sources d'images peut-il traiter ?**
+plusieurs sources variées : 
+- un répertoire avec des photos numérotées déjà extraites (par exemple des photos en rafale extraites d'un appareil photo)
+- des vidéos d'un peu tous les formats standards - mais courtes s'il vous plait, avec 2s, vous aurez besoin d'à peu près 150Mo de disque pour le traitement, alors pour 1 min, ça fait... 4,5 Go ?
+- des images animées sortant de smartphones tels que google Pixel, Samsung, iPhone, avec leurs formats propriétaires...
+
+**attention**, en l'état, limité par mon budget smartphone, j'ai utilisé le google Pixel (9A qui a la bonne idée de ne posséder que 2 objectifs, ce qui est pratique en digiscopie). Ne disposant pas de Samsung ou iPhone (encore question de budget), je suis preneur de vos essais, et si vous m'envoyez des exemples de photos, je me ferai fort des les rendre compatibles - c'est un peu le but.
+
 **Un exemple de ce que fait MotionPhotoWorkBench**
 
 Voici une image extraite du smartphone (mais déjà exportée en format webm par MotionPhotoWorkBench) sans la stabilisation, pour se rendre compte
