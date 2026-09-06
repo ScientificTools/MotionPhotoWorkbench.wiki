@@ -1,1 +1,37 @@
 Welcome to the MotionPhotoWorkbench wiki!
+
+**Que fait cet outil** ? 
+Il a pour but de traiter une video courte, ou une photo animée (smartphone, appareil photo prenant en rafale entre 20 et 80 images qu'il restitue en petit video), afin de pouvoir écarter les photos de mauvaise qualité, stabiliser l'animation, appliquer à toutes une amélioration de colorimétrie, de sélectionner une vue rectangulaire d'export suivant des ratios choisis, et enfin de reconstituer la video, avec une vitesse de défilement choisie, dans un format d'export standard, léger, et adapté aux pages Web.
+
+**Qu'est-ce qu'une photo animée** ?
+Simple ! Depuis le smartphone (ou un appareil photo adapté), on prend une photo comme d'habitude. L'appareil a déjà mémorisé 1s de video avant que vous ne déclenchiez, puis il continue encore 1s après, ce qui réalise une petite video courte de 20 à 80 images.
+
+**A quoi ça sert ? Qu' est-ce que ça apporte ?**
+On peut se le demander... Lorsque cette image video sort du smartphone, c'est un fichier .JPG, qui contient par une astuce d'encodage une des photos fixes, suivi en fin de fichier d'un MPEG contenant la video. 
+Aucun logiciel (presque) ne sait lire ces photos animées autrement qu'en constatant que ça ressemble à un JPEG (photo fixe) et en ne le lisant que comme photo simple, et en écartant le MPEG d'animation. On est condamné à consulter l'animation depuis son téléphone ou appareil photo. A la limite, ça peut servir à choisir la meilleure photo de la rafale, mais pas d'exploitation de la video, simplement, sur une page WEB.
+
+Pourtant, ces animations courtes apportent de la vie et du relief à une photo. Elles n'ont pas non plus la lourdeur des videos de 10 min.
+En ornithologie, les oiseaux étant constamment en mouvement, 1s d'animation, c'est déjà un régal, une tranche de vie, comparé à une photo fixe, plastique, graphique, mais figée, comme empaillée.
+
+**Quelles sont les difficultés ?**
+En parlant d'ornithologie, les photos sont prises avec une longue vue, et un smartphone peu onéreux (digiscopie), ou un appareil photo avec fort téléobjectif. Avec le grossissement important, le confort idéal est d'avoir un trépied, et/ou au moins une optique stabilisée. Mais même là, une video a du mal à garder le sujet centré sur le lapse de temps. Plutôt bien avec un trépied (attention à ne rien faire bouger au moment de déclencher), passablement avec une optique stabilisée, impossible à main levée sans stabilisation.
+
+Possesseur d'une longue vue stabilisée (par flemme de me déplacer avec un trépied), et d'un smartphone pour faire de la digiscopie, j'ai essayé les photos animées, et confronté à l'absence d'outil pour les retravailler, à l'heure de l'aide technique de l'IA dans le développement, je me suis lancé dans l'aventure de créer cet outil manquant. Je l'utilise pour moi, et le met à disposition sans contrainte de license, ni de code source pour tous ceux qui voudraient tenter l'aventure. MotionPhotoWorkBench est né avec des moyens limités : je n'ai pas de MAC, je tourne sous Windows, donc il n'est ciblé que Windows. Si ce projet arrive à intéresser une communauté, il grandira, mais pour l'instant, il a cette limite.
+
+**Un exemple de ce que fait MotionPhotoWorkBench**
+
+Voici une image extraite du smartphone (mais déjà extraite et exportée en format webm par MotionPhotoWorkBench) sans la stabilisation
+ 
+[rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (3,5 Mega)
+
+Dans un logiciel d'image, la photo animée apparait fixe (un PNG de 1 Meg)
+
+<img width="1440" height="1080" alt="frame_0017" src="https://github.com/user-attachments/assets/583c6f7a-e879-4c5a-a042-55eb02509817" />
+a)
+
+Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), en 5min, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de 0,3 Mega, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
+
+[RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
+
+
+
