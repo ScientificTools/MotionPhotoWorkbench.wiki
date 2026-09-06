@@ -31,9 +31,9 @@ plusieurs sources variées :
 
 Voici une image extraite du smartphone (mais déjà exportée en format webm par MotionPhotoWorkBench) sans la stabilisation, pour se rendre compte
  
-[rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (3,5 Mega)
+[rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (image source 3,5 Mega. extraction en webm 0,54 Mega)
 
-Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), entre  5min et 20min de manipulations et traitements, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de 0,3 Mega, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
+Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), **entre  5min et 20min** de manipulations et traitements, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de **0,3 Mega**, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
 
 [RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
 
