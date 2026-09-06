@@ -4,7 +4,7 @@ Welcome to the MotionPhotoWorkbench wiki!
 Il a pour but de traiter une video courte, ou une photo animée (smartphone, appareil photo prenant en rafale entre 20 et 80 images qu'il restitue en petit video), afin de pouvoir écarter les photos de mauvaise qualité, stabiliser l'animation, appliquer à toutes une amélioration de colorimétrie, de sélectionner une vue rectangulaire d'export suivant des ratios choisis, et enfin de reconstituer la video, avec une vitesse de défilement choisie, dans un format d'export standard, léger, et adapté aux pages Web.
 
 **Qu'est-ce qu'une photo animée** ?
-Simple ! Depuis le smartphone (ou un appareil photo adapté), on prend une photo comme d'habitude. L'appareil a déjà mémorisé 1s de video avant que vous ne déclenchiez, puis il continue encore 1s après, ce qui réalise une petite video courte de 20 à 80 images.
+Simple ! Depuis le smartphone (ou un appareil photo adapté), on prend une photo comme d'habitude. L'appareil a déjà mémorisé 1s de video avant que vous ne déclenchiez, puis il continue encore 1s après, ce qui réalise une petite video courte de 20 à 80 images (en fonction de sa capacité à digérer votre fréquence de déclenchements).
 
 **A quoi ça sert ? Qu' est-ce que ça apporte ?**
 On peut se le demander... Lorsque cette image video sort du smartphone, c'est un fichier .JPG, qui contient par une astuce d'encodage une des photos fixes, suivi en fin de fichier d'un MPEG contenant la video. 
