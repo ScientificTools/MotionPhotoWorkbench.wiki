@@ -25,10 +25,12 @@ Voici une image extraite du smartphone (mais déjà exportée en format webm par
  
 [rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (3,5 Mega)
 
-Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), en 5min, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de 0,3 Mega, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
+Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), entre  5min et 20min de manipulations et traitements, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de 0,3 Mega, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
 
 [RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
 
 La taille de **0,3 Mo** est bien légère, écologique, presque étonnante comparée à une image simple. Après, il n'y a pas de magie, une photo fixe peu compressée apportera toujours plus de détail, mais pour une visualisation écran, la photo animée apporte ce plus de vie et de relief : son but n'est pas de pouvoir être imprimée. Les photos graphiques et les video documentaires ont leu intérêt propre. Les photos animées sont inclassables entre les deux, leur plus, c'est la vie et le relief, la petite tranche de vie capturée et pétillante.
 Pour le rapport taille/qualité, le format WEBM est bluffant, presque écologique. Mes résultats oscillent entre 300Ko et 1Mo, rarement plus, en moyenne 500Ko, donc pas de honte à avoir pour les présenter sur des sites WEB.
+
+Attention, si le résultat fait **0,3 Mo**, l'espace de travail temporaire sur disque a nécessité **163Mo**, pour **45 images** : et oui, il faut stocker temporairement les images extraites, colorimétrées et alignées puis croppées avant de pouvoir reconstituer une video et les images sont extraites et traitées au format intermédiaire PNG pour ne pas ajouter de pertes à la compression. Cet espace est bien sûr libérable à la fin, et le travail effectué peut être sauvegardé sans les images dans un fichier projet.
 
