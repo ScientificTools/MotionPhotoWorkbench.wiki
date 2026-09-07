@@ -7,7 +7,7 @@ Image animée provenant d'un Pixel 9A en digiscopie sur une longue vue, **avec f
 
 [rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) 
 
-**Résultat** : video après traitement, au format WEBM de 0,3 Mo, avec recentrage des images, colorimétrie, et sélection de la zone d'export.
+**Résultat** : video après traitement, au format WEBM de 0,3 Mo, avec recentrage des images, colorimétrie, et sélection de la zone d'export. Ce traitement a été fait avec l'option round trip (yoyo) qui double les images avec la séquence avant, puis la même séquence en sens inverse, afin que la dernière image revienne sur la première. L'option "une image sur deux" a permis d'avoir le même nombre d'image que la séquence normale afin de garder la même taille (à peu près). La vitesse de défilement, par défaut à 20 images par secondes a été diminuée à 10 pour avoir le même rendu des mouvements.
 
 [RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
 
