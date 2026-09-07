@@ -3,11 +3,12 @@ Welcome to the MotionPhotoWorkbench wiki!
 **Que fait cet outil ?**
 Il a pour but de retraiter une video courte, ou une photo animée (smartphone, appareil photo prenant en rafale entre 20 et 80 images ), en effectuant des traitements image par image, avant de reconstituer une video dans un format d'export standard, **léger, et adapté aux pages Web** (webM, webP, Mpeg). Vous pourrez choisir les photos à garder, stabiliser l'animation avec un système d'ancrage automatique, appliquer une colorimétrie à l'ensemble des images, cropper le résultat dans un rectangle aux ratios choisis, définir une vitesse de défilement en img/s et contrôler le résultat puis l'exporter dans un format d'export standard, léger, exploitable directement dans une page WEB (webM, Mpeg, webP, gif animé) ou lecteur video (webM, Mpeg).
 
-Exemple : Image animée provenant d'un Pixel 9A en digiscopie sur une longue vue, avec forte instabilité de 3,5 Mo 
+Image animée provenant d'un Pixel 9A en digiscopie sur une longue vue, **avec forte instabilité** de 3,5 Mo 
 
 [rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) 
 
-Résultat : video après traitement, au format WEBM de 0,3 Mo, avec recentrage des images, colorimétrie, et sélection de la zone d'export.
+**Résultat** : video après traitement, au format WEBM de 0,3 Mo, avec recentrage des images, colorimétrie, et sélection de la zone d'export.
+
 [RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
 
 **Qu'est-ce qu'une photo animée** ?
