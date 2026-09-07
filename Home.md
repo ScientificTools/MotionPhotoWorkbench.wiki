@@ -59,7 +59,7 @@ plusieurs sources variées :
      - frames : les 45 frames de départ en PNG
      - final : les frames de travail, visualisées avec la colorimétrie, ne contient pas les images écartées. Chaque changement de colorimétrie repart des frames initiales (frames) : pas d'images supprimées => 45 images aussi
      - aligned : les images centrées et découpées pour se superposer parfaitement, prêtes pour être fusionnées en vidéo. 45 images ici.
-- la **taille du répertoire temporaire sera donc ici de l'ordre de 140Mo** : 1 Mo (PNG) * 45 (nb images) * 3 (répertoires) + 2,3 Mo video MPEG extraite de l'image animée. Ce répertoire temporaire vit le temps du traitement et peut être supprimé à tout moment, auuel cas il sera recalculé à partir de l'image ou répertoire source
+- la **taille du répertoire temporaire sera donc ici de l'ordre de 140Mo** : 1 Mo (PNG) * 45 (nb images) * 3 (répertoires) + 2,3 Mo video MPEG extraite de l'image animée. Ce répertoire temporaire vit le temps du traitement et peut être supprimé à tout moment, auquel cas il sera recalculé à partir de l'image ou répertoire source
 
 **Qualité des images**
 
