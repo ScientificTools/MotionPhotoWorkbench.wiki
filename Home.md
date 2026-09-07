@@ -1,7 +1,13 @@
 Welcome to the MotionPhotoWorkbench wiki!
 
-**Que fait cet outil** ? 
-Il a pour but de traiter une video courte, ou une photo animée (smartphone, appareil photo prenant en rafale entre 20 et 80 images qu'il restitue en petit video), afin de pouvoir écarter les photos de mauvaise qualité, stabiliser l'animation, appliquer à toutes une amélioration de colorimétrie, de sélectionner une vue rectangulaire d'export suivant des ratios choisis, et enfin de reconstituer la video, avec une vitesse de défilement choisie, dans un format d'export standard, léger, et adapté aux pages Web.
+**Que fait cet outil ?**
+Il a pour but de retraiter une video courte, ou une photo animée (smartphone, appareil photo prenant en rafale entre 20 et 80 images ), en effectuant des traitements image par image, avant de reconstituer une video dans un format d'export standard, **léger, et adapté aux pages Web** (webM, webP, Mpeg). Vous pourrez choisir les photos à garder, stabiliser l'animation avec un système d'ancrage automatique, appliquer une colorimétrie à l'ensemble des images, cropper le résultat dans un rectangle aux ratios choisis, définir une vitesse de défilement en img/s et contrôler le résultat puis l'exporter dans un format d'export standard, léger, exploitable directement dans une page WEB (webM, Mpeg, webP, gif animé) ou lecteur video (webM, Mpeg).
+
+Exemple : Video source de 3,5 Mo
+[rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (image source 3,5 Mega. extraction en webm 0,54 Mega)
+
+Résultat : video au format WEBM de 0,3 Mo
+[RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
 
 **Qu'est-ce qu'une photo animée** ?
 Simple ! Depuis le smartphone (ou un appareil photo adapté), on prend une photo comme d'habitude. L'appareil a déjà mémorisé 1s de video avant que vous ne déclenchiez, puis il continue encore 1s après, ce qui réalise une petite video courte de 20 à 80 images (en fonction de sa capacité à digérer votre fréquence de déclenchements).
@@ -19,21 +25,25 @@ En parlant d'ornithologie, les photos sont prises avec une longue vue, et un sma
 
 Possesseur d'une longue vue stabilisée (par flemme de me déplacer avec un trépied), et d'un smartphone pour faire de la digiscopie, j'ai essayé les photos animées, et confronté à l'absence d'outil pour les retravailler, à l'heure de l'aide technique de l'IA dans le développement, je me suis lancé dans l'aventure de créer cet outil manquant. Je l'utilise pour moi, et le met à disposition sans contrainte de license, ni de code source pour tous ceux qui voudraient tenter l'aventure. MotionPhotoWorkBench est né avec des moyens limités : je n'ai pas de MAC, je tourne sous Windows, donc il n'est ciblé que Windows. Si ce projet arrive à intéresser une communauté, il grandira, mais pour l'instant, il a cette limite.
 
+**Comment ça marche**
+
+Ce programme se base sur FFMPEG (libre de droit, très répandu, efficace, merci aux concepteurs) pour décomposer la video en images individuelles, puis il offre les commandes pour recentrer automatiquement chaque image sur un point d'ancrage (stabilisation), recentre automatiquement les images, permet d'en écarter, ou d'appliquer un réglage colorimétrique pour toutes les images. Une prévisualisation en image fixe, avec les mouvements en transparence vous permet de choisir une fenêtre de crop. Puis l'export final est assuré par FFMPEG avec possibilité de prévisualiser la video depuis l'application, avec indication de sa taille. Le pilotage de FFMPEG est transparent. L'ensemble des manipulations est assez rapide (5 à 20 min), et peut être sauvegardé dans un projet (hors frames individuelles qui seront re-extraites en cas de reprise du projet). Le résultat, léger en taille est exploitable dans une simple balise HTML.
+
 **Quels sources d'images peut-il traiter ?**
 plusieurs sources variées : 
-- un répertoire avec des photos numérotées déjà extraites (par exemple des photos en rafale extraites d'un appareil photo)
+- un répertoire avec des photos ordonnées déjà extraites (peu importe leur conventions de noms ou leur format, elles seront prises par ordre alphabétique) : on a ici coupé le passage de la video aux images individuelles pour pouvoir traiter les rafales de photos déjà disponibles en images individuelles
 - des vidéos d'un peu tous les formats standards - mais courtes s'il vous plait, avec 2s, vous aurez besoin d'à peu près 150Mo de disque pour le traitement, alors pour 1 min, ça fait... 4,5 Go ?
-- des images animées sortant de smartphones tels que google Pixel, Samsung, iPhone, avec leurs formats propriétaires...
+- des images animées sortant de smartphones tels que google Pixel, Samsung, iPhone, avec leurs formats propriétaires : une image + une video à la suite dans le même fichier.
 
-**attention**, en l'état, limité par mon budget smartphone, j'ai utilisé le google Pixel (9A qui a la bonne idée de ne posséder que 2 objectifs, ce qui est pratique en digiscopie). Ne disposant pas de Samsung ou iPhone (encore question de budget), je suis preneur de vos retours, et si vous m'envoyez des exemples de photos, je me ferai fort des les rendre compatibles - c'est un peu le but.
+**attention**, en l'état, limité par mon budget smartphone, j'ai utilisé le seul que j'avais, un google Pixel (9A qui a la bonne idée de ne posséder que 2 objectifs, ce qui est pratique en digiscopie). Ne disposant pas de Samsung ou iPhone, je suis preneur de vos retours, et si le programme ne les reconnait pas, n'hésitez pas à m'envoyez des exemples sources de photos, je me ferai fort des les rendre compatibles - c'est un peu le but.
 
-**Un exemple de ce que fait MotionPhotoWorkBench**
+**Un exemple de ce que fait MotionPhotoWorkBench et poids associés**
 
 Voici une image extraite du smartphone (mais déjà exportée en format webm par MotionPhotoWorkBench) sans la stabilisation, pour se rendre compte
  
-[rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (image source 3,5 Mega. extraction en webm 0,54 Mega)
+[rougeGorge_source.webm](https://github.com/user-attachments/assets/6a9e5c65-248a-49af-a273-41ece9fb6861) (image source 3,5 Mo. extraction en webm 0,54 Mo)
 
-Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), **entre  5min et 20min** de manipulations et traitements, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de **0,3 Mega**, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
+Après traitement de la stabilisation, colorimétrie, cropping avec proportion choisie, et effet yoyo (chacun étant à la décision de l'utilisateur), **entre  5min et 20min** de manipulations et traitements, on obtient une vidéo au format WEBM (ou MPEG, WEBP, GIF animé) légère de **0,3 Mo**, utilisable sur une page WEB, comme une image classique avec une simple balise HTML, ou un lecteur video pilotable standard multi-navigateur : 
 
 [RougeGorge__stabilise_roundTrip_1ImageSur2_colorimetrie.webm](https://github.com/user-attachments/assets/bb597a6b-fac5-4b98-9630-c5bc78e0f8cc)
 
