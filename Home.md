@@ -15,9 +15,11 @@ Image animée provenant d'un Pixel 9A en digiscopie sur une longue vue, **avec f
 Simple ! Depuis le smartphone (ou un appareil photo adapté), on prend une photo comme d'habitude. L'appareil a déjà mémorisé 1s de video avant que vous ne déclenchiez, puis il continue encore 1s après, ce qui réalise une petite video courte de 20 à 80 images (en fonction de sa capacité à digérer votre fréquence de déclenchements).
 
 **A quoi ça sert ? Qu' est-ce que ça apporte ?**
-On peut se le demander... Lorsque cette image video sort du smartphone, c'est un fichier .JPG, qui contient par une astuce d'encodage une des photos fixes, suivi en fin de fichier d'un MPEG contenant la video. 
-Aucun logiciel (presque) ne sait lire ces photos animées autrement qu'en constatant que ça ressemble à un JPEG (photo fixe) et en n'exploitant que le JPEG comme photo simple, et en oubliant le MPEG d'animation. 
-Donc à quoi ça sert : pas grand chose... On est condamné à consulter l'animation depuis son smartphone ou appareil photo. A la limite, ça peut servir à choisir la meilleure photo de la rafale, mais pas d'exploitation de la video, simplement, sur une page WEB.
+On peut se le demander... Lorsque cette image video sort du smartphone, c'est un fichier .JPG, qui contient, par une astuce d'encodage maison, une photo fixe, et un fichier MPEG à la queue leu leu dans le même fichier. 
+
+Rares sont les logiciels qui savent exploiter la video incrustée à la fin du fichier. Ils ne savent restituer que l'image simple. Les pages WEB ne savent pas non plus les exploiter autrement qu'en visualisant l'image simple.
+ 
+Donc à quoi ça sert ? Pas grand chose en l'état... On est condamné à consulter l'animation depuis son smartphone ou appareil photo. Ca sert à pouvoir  choisir la meilleure photo de la rafale, mais pas à exploiter la video.
 
 Pourtant, ces animations courtes apportent de la vie et du relief à une photo. Elles n'ont pas non plus la lourdeur des videos de 10 min.
 En ornithologie, les oiseaux étant constamment en mouvement, 1s d'animation, c'est déjà un régal, une tranche de vie, comparé à une photo fixe, plastique, graphique, mais figée, comme empaillée.
