@@ -1,6 +1,6 @@
 Welcome to the MotionPhotoWorkbench wiki!
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/934754b6-1467-4e83-bbfe-61c0c9d6e843" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2068b1fa-8ffd-4af3-9e80-5b332cc958f9" />
 
 # MotionPhotoWorkbench
 
