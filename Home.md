@@ -2,6 +2,8 @@ Welcome to the MotionPhotoWorkbench wiki!
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2068b1fa-8ffd-4af3-9e80-5b332cc958f9" />
 
+**Exemple of Web site** with light stabilized videos processed from motion pictures with this tool : https://www.baladechampvert.fr/
+
 # MotionPhotoWorkbench
 
 **What does this tool do?**  
